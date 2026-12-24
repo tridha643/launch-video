@@ -1,0 +1,226 @@
+{
+ "fps": 30,
+ "frames": 508,
+ "seconds": 16.9333,
+ "ring_drawn_from": 0.3,
+ "ring_drawn_to": 0.87,
+ "cues": [
+  {
+   "frame": 0,
+   "t": 0.0,
+   "frames": 45,
+   "what": "exam",
+   "desc": "red pencil circles the wrong sum on squared paper"
+  },
+  {
+   "frame": 45,
+   "t": 1.5,
+   "frames": 27,
+   "what": "proof",
+   "desc": "editor's pencil on a typed page"
+  },
+  {
+   "frame": 72,
+   "t": 2.4,
+   "frames": 18,
+   "what": "calendar",
+   "desc": "felt pen, wall calendar, the 24th"
+  },
+  {
+   "frame": 90,
+   "t": 3.0,
+   "frames": 15,
+   "what": "eggs",
+   "desc": "pen round a cracked egg"
+  },
+  {
+   "frame": 105,
+   "t": 3.5,
+   "frames": 13,
+   "what": "news",
+   "desc": "felt pen on newsprint"
+  },
+  {
+   "frame": 118,
+   "t": 3.933,
+   "frames": 11,
+   "what": "ketchup",
+   "desc": "ketchup squeezed on a plate"
+  },
+  {
+   "frame": 129,
+   "t": 4.3,
+   "frames": 10,
+   "what": "map",
+   "desc": "felt pen on a folded paper map"
+  },
+  {
+   "frame": 139,
+   "t": 4.633,
+   "frames": 9,
+   "what": "stitch",
+   "desc": "red thread embroidered on linen"
+  },
+  {
+   "frame": 148,
+   "t": 4.933,
+   "frames": 8,
+   "what": "train",
+   "desc": "red train round a snowy viaduct, from above"
+  },
+  {
+   "frame": 156,
+   "t": 5.2,
+   "frames": 7,
+   "what": "lipstick",
+   "desc": "lipstick on a bathroom mirror"
+  },
+  {
+   "frame": 163,
+   "t": 5.433,
+   "frames": 7,
+   "what": "crowd",
+   "desc": "people in red coats on a plaza, from above"
+  },
+  {
+   "frame": 170,
+   "t": 5.667,
+   "frames": 6,
+   "what": "pool",
+   "desc": "inflatable tube on a swimming pool"
+  },
+  {
+   "frame": 176,
+   "t": 5.867,
+   "frames": 6,
+   "what": "spray",
+   "desc": "spray paint on concrete"
+  },
+  {
+   "frame": 182,
+   "t": 6.067,
+   "frames": 5,
+   "what": "contact",
+   "desc": "grease pencil on a photo contact sheet"
+  },
+  {
+   "frame": 187,
+   "t": 6.233,
+   "frames": 5,
+   "what": "board",
+   "desc": "chalk on a slate tactics board"
+  },
+  {
+   "frame": 192,
+   "t": 6.4,
+   "frames": 4,
+   "what": "blue",
+   "desc": "china marker on a blueprint"
+  },
+  {
+   "frame": 196,
+   "t": 6.533,
+   "frames": 4,
+   "what": "neon",
+   "desc": "neon tube on dark tiles"
+  },
+  {
+   "frame": 200,
+   "t": 6.667,
+   "frames": 4,
+   "what": "lights",
+   "desc": "car tail-lights round a forest road at night"
+  },
+  {
+   "frame": 204,
+   "t": 6.8,
+   "frames": 12,
+   "what": "stars",
+   "desc": "grease pencil on an astronomy glass plate"
+  },
+  {
+   "frame": 216,
+   "t": 7.2,
+   "what": "black",
+   "desc": "STOP. Everything drops away: only the red loop on black"
+  },
+  {
+   "frame": 221,
+   "t": 7.367,
+   "what": "line1",
+   "desc": "\"You already know how.\" rises inside the loop"
+  },
+  {
+   "frame": 262,
+   "t": 8.7333,
+   "what": "fare",
+   "desc": "white: a price on a booking page, circled. Caption: \"Circle anything your agent makes.\""
+  },
+  {
+   "frame": 274,
+   "t": 9.1333,
+   "what": "doc",
+   "desc": "a line in a document, circled"
+  },
+  {
+   "frame": 286,
+   "t": 9.5333,
+   "what": "code",
+   "desc": "a line of code, circled"
+  },
+  {
+   "frame": 298,
+   "t": 9.9333,
+   "what": "art",
+   "desc": "the sun in a picture, circled"
+  },
+  {
+   "frame": 310,
+   "t": 10.3333,
+   "what": "grey",
+   "desc": "a grey button on the booking page, circled; hold"
+  },
+  {
+   "frame": 346,
+   "t": 11.5333,
+   "what": "line2",
+   "desc": "caption changes to \"Your agent fixes it.\""
+  },
+  {
+   "frame": 364,
+   "t": 12.1333,
+   "what": "green",
+   "desc": "the button and the loop both turn green: the reward"
+  },
+  {
+   "frame": 394,
+   "t": 13.1333,
+   "what": "logo",
+   "desc": "cobalt blue. The loop shrinks fast and becomes the red full stop of \"Draugh.\""
+  },
+  {
+   "frame": 406,
+   "t": 13.5333,
+   "what": "stop",
+   "desc": "the full stop lands"
+  },
+  {
+   "frame": 424,
+   "t": 14.1333,
+   "what": "tag",
+   "desc": "\"A board you share with your agent.\""
+  },
+  {
+   "frame": 442,
+   "t": 14.7333,
+   "what": "handle",
+   "desc": "link and maker's handle rise"
+  },
+  {
+   "frame": 508,
+   "t": 16.9333,
+   "what": "end",
+   "desc": "last frame"
+  }
+ ]
+}
