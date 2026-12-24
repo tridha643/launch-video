@@ -38,6 +38,8 @@ Drive the real app with Playwright and film real states: typing letter by letter
 - Use official logos and colours from each brand's own press page, unaltered, in a plain "works with" line.
 - If you retouch a capture, tell the user.
 
+Terminal or person in the film? See [references/tools.md](references/tools.md), which also lists every tool used before and what for.
+
 Need generated pictures, voice, music or effects? Read [references/sourcing.md](references/sourcing.md) first.
 
 ## 3. Build the scenes
@@ -49,7 +51,7 @@ python3 -m venv .venv && .venv/bin/pip install numpy scipy soundfile
 bash sheet.sh look "10,30,50,110"        # contact sheet of chosen frames
 ```
 
-`film.js` holds the timeline and `core.js` the engine. Read [references/engine.md](references/engine.md) before writing a scene.
+`film.js` holds the timeline and `core.js` the engine. Read [references/engine.md](references/engine.md) before writing a scene. For a shot that needs real light and materials, use Blender through Baku: [references/blender.md](references/blender.md).
 
 Taste rules that survived feedback:
 

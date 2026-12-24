@@ -7,7 +7,7 @@ You direct: story, shot list, scene code, final cut and final say. Hand out piec
 | Narration lines and their rhythm | Astra | Wrote tighter, funnier lines than the director's drafts, then fitted them to the beat |
 | Pacing review from timecoded contact sheets | Astra | A second editor from another model family |
 | Pictures made from a reference: restyles, exact variants | Astra | Its image editing holds character and layout between versions |
-| Blender shots of objects: paper, light, cloth | Astra | Real materials and physical light, all scripted headlessly |
+| Blender shots of objects: paper, light, cloth | Astra | Real materials and physical light, scripted through Baku ([blender.md](blender.md)) |
 | Foley, cut and synced | Astra | 12 generated takes placed within 2 ms of their cue frames |
 | Judging voices and takes, checking the mix | a model that opens audio natively, such as Gemini | You can't hear |
 | Studying reference films | one research agent per studio or film | Returns cut times and rules, keeps the frames out of your context |

@@ -20,6 +20,8 @@ You need Node 20+, Python 3 and ffmpeg. A GPU isn't required.
 |---|---|
 | `SKILL.md` | The process: story, capture, scenes, sound, checks |
 | `references/crew.md` | Which jobs to give another model, such as Astra, and where that didn't pay off |
+| `references/tools.md` | Every tool behind the Draugh film, and what each one did |
+| `references/blender.md` | Blender shots through Baku |
 | `references/engine.md` | How the renderer works, and its traps |
 | `references/sound.md` | Timing, voice and mixing |
 | `references/sourcing.md` | Generated pictures, voice and effects, and what they need checked |
