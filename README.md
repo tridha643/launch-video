@@ -4,6 +4,16 @@ An agent skill for making software launch videos: a 60-second film or a short cl
 
 Your coding agent films your real product, builds 3D scenes from the captures in three.js, times a soundtrack to the cuts, and checks the result with a viewer who has never seen the product. It came out of making the launch film for [Draugh](https://github.com/tridha643/draugh).
 
+## Made with it
+
+**The film (60 s).** Highlights below. [Watch it with sound](https://github.com/tridha643/launch-video/blob/media/film.mp4).
+
+[![Highlights of the Draugh launch film: click what's wrong, say what you want, your agent fixes it](https://raw.githubusercontent.com/tridha643/launch-video/media/film.webp)](https://github.com/tridha643/launch-video/blob/media/film.mp4)
+
+**The short (17 s).** One red circle stays still while the world changes around it. [Watch it with sound](https://github.com/tridha643/launch-video/blob/media/short.mp4).
+
+[![The Draugh short: a red circle stays in place as every cut changes what it's drawn on](https://raw.githubusercontent.com/tridha643/launch-video/media/short.webp)](https://github.com/tridha643/launch-video/blob/media/short.mp4)
+
 ## Install
 
 ```bash
