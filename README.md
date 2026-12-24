@@ -6,13 +6,13 @@ Your coding agent films your real product, builds 3D scenes from the captures in
 
 ## Made with it
 
-**The film (60 s).** Highlights below. [Watch it with sound](https://github.com/tridha643/launch-video/blob/media/film.mp4).
+**The film (60 s).** Highlights below. [Watch it with sound](https://tridha643.github.io/launch-video/film.html).
 
-[![Highlights of the Draugh launch film: click what's wrong, say what you want, your agent fixes it](https://raw.githubusercontent.com/tridha643/launch-video/media/film.webp)](https://github.com/tridha643/launch-video/blob/media/film.mp4)
+[![Highlights of the Draugh launch film: click what's wrong, say what you want, your agent fixes it](https://raw.githubusercontent.com/tridha643/launch-video/media/film.webp)](https://tridha643.github.io/launch-video/film.html)
 
-**The short (17 s).** One red circle stays still while the world changes around it. [Watch it with sound](https://github.com/tridha643/launch-video/blob/media/short.mp4).
+**The short (17 s).** One red circle stays still while the world changes around it. [Watch it with sound](https://tridha643.github.io/launch-video/short.html).
 
-[![The Draugh short: a red circle stays in place as every cut changes what it's drawn on](https://raw.githubusercontent.com/tridha643/launch-video/media/short.webp)](https://github.com/tridha643/launch-video/blob/media/short.mp4)
+[![The Draugh short: a red circle stays in place as every cut changes what it's drawn on](https://raw.githubusercontent.com/tridha643/launch-video/media/short.webp)](https://tridha643.github.io/launch-video/short.html)
 
 ## Install
 
